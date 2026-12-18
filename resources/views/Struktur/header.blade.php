@@ -9,7 +9,7 @@
     <a href="index.html" class="logo d-flex align-items-center justify-content-center">
       <!-- Uncomment the line below if you also wish to use an image logo -->
       <!-- <img src="{{ asset('assets/img/logo.png') }}" alt=""> -->
-      <h1 class="sitename">Satou Kazuma</h1>
+      <h1 class="sitename">Sahat Arlen</h1>
     </a>
 
     <div class="social-links text-center">
