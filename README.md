@@ -47,6 +47,7 @@ Aplikasi web berbasis **Laravel** untuk memantau akses pintu biometrik (*fingerp
 - `resources/views/Struktur/navbar.blade.php` — Navigasi utama dan tombol login/logout.
 - `database/seeders/DatabaseSeeder.php` — *Seeder* idempoten untuk menyiapkan akun pengguna awal.
 
+<h1>Menu Log Aktivitas</h1>
 <img src="public/assets/img/logaktivitas.png" alt="Tangkapan Layar Menu Log Aktivitas">
 ---
 
